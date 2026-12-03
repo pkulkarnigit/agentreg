@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:42:52.079382122Z",
+  "generated_at": "2026-12-03T05:54:39.34430754Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -371,7 +371,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "neon-postgres",
-      "PluginVersion": "3.0.11",
+      "PluginVersion": "3.1.1",
       "Skills": [
         "neon",
         "neon-ai-gateway",
@@ -434,7 +434,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "upstash",
-      "PluginVersion": "1.2.11",
+      "PluginVersion": "1.2.12",
       "Skills": [
         "redis-best-practices",
         "upstash",
