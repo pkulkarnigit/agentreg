@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:54:29.022639566Z",
+  "generated_at": "2026-12-06T14:53:23.932842416Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -434,7 +434,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "upstash",
-      "PluginVersion": "1.2.14",
+      "PluginVersion": "1.2.16",
       "Skills": [
         "redis-best-practices",
         "upstash",
