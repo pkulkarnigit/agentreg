@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:53:23.932842416Z",
+  "generated_at": "2026-12-07T17:53:09.140518016Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -344,12 +344,12 @@
     {
       "Name": "hindsight",
       "Category": "Data \u0026 APIs",
-      "RepoURL": "https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/agent-plugin",
+      "RepoURL": "https://github.com/hindsightai/hindsight/tree/main/hindsight-integrations/agent-plugin",
       "Author": "Vectorize",
       "AuthorURL": "https://hindsight.vectorize.io",
       "Description": "long-term agent memory (retain/recall/reflect) exposed as portable MCP tools.",
       "Tag": "production",
-      "Owner": "vectorize-io",
+      "Owner": "hindsightai",
       "Repo": "hindsight",
       "Ref": "main",
       "Subpath": "hindsight-integrations/agent-plugin",
@@ -434,7 +434,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "upstash",
-      "PluginVersion": "1.2.16",
+      "PluginVersion": "1.2.17",
       "Skills": [
         "redis-best-practices",
         "upstash",
