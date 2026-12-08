@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:53:09.140518016Z",
+  "generated_at": "2026-12-08T17:27:26.321429756Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -100,7 +100,7 @@
       "Subpath": "skills/b2c",
       "Valid": true,
       "PluginName": "b2c",
-      "PluginVersion": "1.16.2",
+      "PluginVersion": "1.16.3",
       "Skills": [
         "b2c-business-manager-extensions",
         "b2c-controllers",
@@ -447,6 +447,7 @@
         "upstash-qstash-js",
         "upstash-ratelimit-js",
         "upstash-redis-js",
+        "upstash-redis-start",
         "upstash-search-js",
         "upstash-vector-js",
         "upstash-workflow-js"
