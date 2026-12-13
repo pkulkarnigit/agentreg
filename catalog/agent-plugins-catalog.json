@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:15:42.944512379Z",
+  "generated_at": "2026-12-13T20:36:46.512264261Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -511,7 +511,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "exa",
-      "PluginVersion": "3.5.1",
+      "PluginVersion": "3.5.2",
       "Skills": [
         "exa-agent",
         "search"
