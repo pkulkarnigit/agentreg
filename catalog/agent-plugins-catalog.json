@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:52:58.062124728Z",
+  "generated_at": "2026-12-16T01:45:24.052220422Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -399,7 +399,7 @@
       "Ref": "main",
       "Subpath": "packages/plugin",
       "Valid": true,
-      "PluginName": "open-knowledge",
+      "PluginName": "openknowledge",
       "PluginVersion": "0.1.0",
       "HasMCP": true
     },
