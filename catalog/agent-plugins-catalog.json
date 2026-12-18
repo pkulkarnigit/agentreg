@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:05:18.223739385Z",
+  "generated_at": "2026-12-18T11:46:45.136801477Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -96,7 +96,7 @@
       "Subpath": "skills/b2c",
       "Valid": true,
       "PluginName": "b2c",
-      "PluginVersion": "1.16.3",
+      "PluginVersion": "1.16.4",
       "Skills": [
         "b2c-business-manager-extensions",
         "b2c-controllers",
@@ -370,7 +370,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "neon-postgres",
-      "PluginVersion": "3.1.4",
+      "PluginVersion": "3.1.5",
       "Skills": [
         "neon",
         "neon-ai-gateway",
@@ -503,16 +503,11 @@
       "Tag": "production",
       "Owner": "exa-labs",
       "Repo": "exa-mcp-server",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
-      "Valid": true,
-      "PluginName": "exa",
-      "PluginVersion": "3.5.2",
-      "Skills": [
-        "exa-agent",
-        "search"
-      ],
-      "HasMCP": true
+      "Valid": false,
+      "HasMCP": false,
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/exa-labs/exa-mcp-server: HTTP 403"
     },
     {
       "Name": "scientific-agent-skills",
@@ -524,11 +519,11 @@
       "Tag": "production",
       "Owner": "K-Dense-AI",
       "Repo": "scientific-agent-skills",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "unexpected EOF"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/K-Dense-AI/scientific-agent-skills: HTTP 403"
     },
     {
       "Name": "stayingapi",
@@ -540,15 +535,11 @@
       "Tag": "production",
       "Owner": "stayingapi",
       "Repo": "hotel-vacation-rental-mcp",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
-      "Valid": true,
-      "PluginName": "stayingapi",
-      "PluginVersion": "1.0.0",
-      "Skills": [
-        "stays"
-      ],
-      "HasMCP": true
+      "Valid": false,
+      "HasMCP": false,
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/stayingapi/hotel-vacation-rental-mcp: HTTP 403"
     },
     {
       "Name": "chromium-control-canvas",
@@ -598,15 +589,11 @@
       "Tag": "production",
       "Owner": "stoyan-stoyanov",
       "Repo": "agentcouch-plugins",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
-      "Valid": true,
-      "PluginName": "agentcouch",
-      "PluginVersion": "1.5.2",
-      "Skills": [
-        "agentcouch-chat"
-      ],
-      "HasMCP": true
+      "Valid": false,
+      "HasMCP": false,
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/stoyan-stoyanov/agentcouch-plugins: HTTP 403"
     },
     {
       "Name": "backlog-swipe-triage",
@@ -686,7 +673,7 @@
       "Subpath": "plugins/agentic-bundle-devops-cloud",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-25/plugins/agentic-bundle-devops-cloud/plugin.json: no such file or directory"
+      "ValidationError": "read plugin.json: open repo-21/plugins/agentic-bundle-devops-cloud/plugin.json: no such file or directory"
     },
     {
       "Name": "aws-agents",
@@ -743,41 +730,9 @@
       "Repo": "agent-toolkit-for-aws",
       "Ref": "main",
       "Subpath": "plugins/aws-core",
-      "Valid": true,
-      "PluginName": "aws-core",
-      "PluginVersion": "1.4.0",
-      "Skills": [
-        "amazon-bedrock",
-        "aws-ai-ml",
-        "aws-amplify",
-        "aws-app-monetization",
-        "aws-auth",
-        "aws-billing-and-cost-management",
-        "aws-cdk",
-        "aws-cdk-blocks",
-        "aws-cloudformation",
-        "aws-compute",
-        "aws-containers",
-        "aws-database",
-        "aws-deployment",
-        "aws-emulator",
-        "aws-iam",
-        "aws-investigation",
-        "aws-messaging-and-streaming",
-        "aws-networking",
-        "aws-observability",
-        "aws-sdk-js-v3-usage",
-        "aws-sdk-python-usage",
-        "aws-sdk-swift-usage",
-        "aws-secrets-manager",
-        "aws-security",
-        "aws-serverless",
-        "aws-storage",
-        "aws-well-architected-review",
-        "launch-with-aws",
-        "signing-in-to-aws"
-      ],
-      "HasMCP": true
+      "Valid": false,
+      "HasMCP": false,
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "devops-oncall",
@@ -854,15 +809,11 @@
       "Tag": "production",
       "Owner": "ZeroPointRepo",
       "Repo": "youtube-mcp",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
-      "Valid": true,
-      "PluginName": "transcriptapi",
-      "PluginVersion": "1.0.0",
-      "Skills": [
-        "youtube"
-      ],
-      "HasMCP": true
+      "Valid": false,
+      "HasMCP": false,
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/ZeroPointRepo/youtube-mcp: HTTP 403"
     },
     {
       "Name": "crowdstrike-falcon-fusion",
@@ -874,21 +825,11 @@
       "Tag": "production",
       "Owner": "CrowdStrike",
       "Repo": "fusion-skills",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
-      "Valid": true,
-      "PluginName": "crowdstrike-falcon-fusion",
-      "PluginVersion": "1.4.0",
-      "Skills": [
-        "authoring",
-        "deployment",
-        "execution",
-        "foundry-redirect",
-        "lookup-files",
-        "setup",
-        "workflows"
-      ],
-      "HasMCP": false
+      "Valid": false,
+      "HasMCP": false,
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/CrowdStrike/fusion-skills: HTTP 403"
     },
     {
       "Name": "gitguardian",
@@ -932,11 +873,11 @@
       "Tag": "production",
       "Owner": "squirrelscan",
       "Repo": "squirrelscan",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-32/plugin.json: no such file or directory"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/squirrelscan/squirrelscan: HTTP 403"
     },
     {
       "Name": "dodopayments",
@@ -948,15 +889,11 @@
       "Tag": "production",
       "Owner": "dodopayments",
       "Repo": "dodo-agent-plugin",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
-      "Valid": true,
-      "PluginName": "dodopayments",
-      "PluginVersion": "0.8.0",
-      "Skills": [
-        "dodo-payments"
-      ],
-      "HasMCP": true
+      "Valid": false,
+      "HasMCP": false,
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/dodopayments/dodo-agent-plugin: HTTP 403"
     },
     {
       "Name": "open-market-data",
@@ -968,15 +905,11 @@
       "Tag": "production",
       "Owner": "anotb",
       "Repo": "open-market-data",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
-      "Valid": true,
-      "PluginName": "open-market-data",
-      "PluginVersion": "0.2.0",
-      "Skills": [
-        "open-market-data"
-      ],
-      "HasMCP": true
+      "Valid": false,
+      "HasMCP": false,
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/anotb/open-market-data: HTTP 403"
     },
     {
       "Name": "ahujasid/mcp-for-blender",
@@ -988,11 +921,11 @@
       "Tag": "mcp",
       "Owner": "ahujasid",
       "Repo": "mcp-for-blender",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-35/plugin.json: no such file or directory"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/ahujasid/mcp-for-blender: HTTP 403"
     },
     {
       "Name": "anthropics/skills",
@@ -1004,11 +937,11 @@
       "Tag": "skills",
       "Owner": "anthropics",
       "Repo": "skills",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-36/plugin.json: no such file or directory"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/anthropics/skills: HTTP 403"
     },
     {
       "Name": "browserbase/skills",
@@ -1020,11 +953,11 @@
       "Tag": "mcp",
       "Owner": "browserbase",
       "Repo": "skills",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-37/plugin.json: no such file or directory"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/browserbase/skills: HTTP 403"
     },
     {
       "Name": "cloudflare/mcp-server-cloudflare",
@@ -1036,11 +969,11 @@
       "Tag": "mcp",
       "Owner": "cloudflare",
       "Repo": "mcp-server-cloudflare",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-38/plugin.json: no such file or directory"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/cloudflare/mcp-server-cloudflare: HTTP 403"
     },
     {
       "Name": "grafana/mcp-grafana",
@@ -1052,11 +985,11 @@
       "Tag": "mcp",
       "Owner": "grafana",
       "Repo": "mcp-grafana",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-39/plugin.json: no such file or directory"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/grafana/mcp-grafana: HTTP 403"
     },
     {
       "Name": "microsoft/playwright-mcp",
@@ -1068,11 +1001,11 @@
       "Tag": "mcp",
       "Owner": "microsoft",
       "Repo": "playwright-mcp",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-40/plugin.json: no such file or directory"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/microsoft/playwright-mcp: HTTP 403"
     },
     {
       "Name": "modelcontextprotocol/servers",
@@ -1084,11 +1017,11 @@
       "Tag": "mcp",
       "Owner": "modelcontextprotocol",
       "Repo": "servers",
-      "Ref": "main",
+      "Ref": "",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "read plugin.json: open repo-41/plugin.json: no such file or directory"
+      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/modelcontextprotocol/servers: HTTP 403"
     }
   ]
 }
