@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:15:06.942974294Z",
+  "generated_at": "2026-12-20T11:23:24.222301774Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -544,7 +544,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "stayingapi",
-      "PluginVersion": "1.0.0",
+      "PluginVersion": "1.0.1",
       "Skills": [
         "stays"
       ],
