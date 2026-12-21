@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:23:24.222301774Z",
+  "generated_at": "2026-12-21T13:48:36.638467627Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -383,15 +383,15 @@
       "HasMCP": true
     },
     {
-      "Name": "open-knowledge",
+      "Name": "openknowledge",
       "Category": "Data \u0026 APIs",
-      "RepoURL": "https://github.com/inkeep/open-knowledge/tree/main/packages/plugin",
+      "RepoURL": "https://github.com/inkeep/openknowledge/tree/main/packages/plugin",
       "Author": "Inkeep",
       "AuthorURL": "https://inkeep.com",
       "Description": "a CRDT knowledge base with real-time collaboration, exposed to agents as tools.",
       "Tag": "production",
       "Owner": "inkeep",
-      "Repo": "open-knowledge",
+      "Repo": "openknowledge",
       "Ref": "main",
       "Subpath": "packages/plugin",
       "Valid": true,
@@ -578,15 +578,9 @@
       "Repo": "agent-native",
       "Ref": "main",
       "Subpath": ".agents/plugins/agent-native-visual-plans",
-      "Valid": true,
-      "PluginName": "agent-native-visual-plans",
-      "PluginVersion": "1.0.0+codex.43a0c3067088",
-      "Skills": [
-        "visual-plan",
-        "visual-recap",
-        "visualize-repo"
-      ],
-      "HasMCP": true
+      "Valid": false,
+      "HasMCP": false,
+      "FetchError": "unexpected EOF"
     },
     {
       "Name": "agentcouch",
