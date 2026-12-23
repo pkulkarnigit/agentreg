@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:11:45.090781312Z",
+  "generated_at": "2026-12-23T12:53:43.30377009Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -96,7 +96,7 @@
       "Subpath": "skills/b2c",
       "Valid": true,
       "PluginName": "b2c",
-      "PluginVersion": "1.16.4",
+      "PluginVersion": "1.17.0",
       "Skills": [
         "b2c-business-manager-extensions",
         "b2c-controllers",
@@ -370,7 +370,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "neon-postgres",
-      "PluginVersion": "3.1.6",
+      "PluginVersion": "3.1.7",
       "Skills": [
         "neon",
         "neon-ai-gateway",
@@ -737,9 +737,41 @@
       "Repo": "agent-toolkit-for-aws",
       "Ref": "main",
       "Subpath": "plugins/aws-core",
-      "Valid": false,
-      "HasMCP": false,
-      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
+      "Valid": true,
+      "PluginName": "aws-core",
+      "PluginVersion": "1.4.0",
+      "Skills": [
+        "amazon-bedrock",
+        "aws-ai-ml",
+        "aws-amplify",
+        "aws-app-monetization",
+        "aws-auth",
+        "aws-billing-and-cost-management",
+        "aws-cdk",
+        "aws-cdk-blocks",
+        "aws-cloudformation",
+        "aws-compute",
+        "aws-containers",
+        "aws-database",
+        "aws-deployment",
+        "aws-emulator",
+        "aws-iam",
+        "aws-investigation",
+        "aws-messaging-and-streaming",
+        "aws-networking",
+        "aws-observability",
+        "aws-sdk-js-v3-usage",
+        "aws-sdk-python-usage",
+        "aws-sdk-swift-usage",
+        "aws-secrets-manager",
+        "aws-security",
+        "aws-serverless",
+        "aws-storage",
+        "aws-well-architected-review",
+        "launch-with-aws",
+        "signing-in-to-aws"
+      ],
+      "HasMCP": true
     },
     {
       "Name": "devops-oncall",
