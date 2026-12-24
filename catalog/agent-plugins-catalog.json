@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:53:43.30377009Z",
+  "generated_at": "2026-12-24T12:57:53.613486031Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -739,7 +739,7 @@
       "Subpath": "plugins/aws-core",
       "Valid": true,
       "PluginName": "aws-core",
-      "PluginVersion": "1.4.0",
+      "PluginVersion": "1.5.0",
       "Skills": [
         "amazon-bedrock",
         "aws-ai-ml",
@@ -760,9 +760,7 @@
         "aws-messaging-and-streaming",
         "aws-networking",
         "aws-observability",
-        "aws-sdk-js-v3-usage",
-        "aws-sdk-python-usage",
-        "aws-sdk-swift-usage",
+        "aws-sdk-usage",
         "aws-secrets-manager",
         "aws-security",
         "aws-serverless",
