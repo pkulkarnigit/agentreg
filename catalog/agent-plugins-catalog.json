@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:24:11.587136536Z",
+  "generated_at": "2026-12-31T13:41:13.370124828Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -135,7 +135,7 @@
       "Subpath": "plugins/csharp-dotnet-development",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "daisyui",
@@ -242,7 +242,7 @@
       "Subpath": "plugins/testing-automation",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "vuetify-mcp",
@@ -338,7 +338,7 @@
       "Subpath": "plugins/database-data-management",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "hindsight",
@@ -370,7 +370,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "neon-postgres",
-      "PluginVersion": "3.1.7",
+      "PluginVersion": "3.1.8",
       "Skills": [
         "neon",
         "neon-ai-gateway",
@@ -564,7 +564,7 @@
       "Subpath": "plugins/chromium-control-canvas",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "agent-native-visual-plans",
@@ -616,7 +616,7 @@
       "Subpath": "plugins/backlog-swipe-triage",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "project-planning",
@@ -632,7 +632,7 @@
       "Subpath": "plugins/project-planning",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "release-notes-showcase",
@@ -648,7 +648,7 @@
       "Subpath": "plugins/release-notes-showcase",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "where-was-i",
@@ -664,7 +664,7 @@
       "Subpath": "plugins/where-was-i",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "agentic-bundle-devops-cloud",
@@ -723,7 +723,7 @@
       "Subpath": "plugins/aws-cloud-development",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "aws-core",
@@ -785,7 +785,7 @@
       "Subpath": "plugins/devops-oncall",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "sentry",
@@ -834,7 +834,7 @@
       "Subpath": "plugins/skill-image-gen",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "transcriptapi",
@@ -846,11 +846,15 @@
       "Tag": "production",
       "Owner": "ZeroPointRepo",
       "Repo": "youtube-mcp",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
-      "Valid": false,
-      "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/ZeroPointRepo/youtube-mcp: HTTP 403"
+      "Valid": true,
+      "PluginName": "transcriptapi",
+      "PluginVersion": "1.0.0",
+      "Skills": [
+        "youtube"
+      ],
+      "HasMCP": true
     },
     {
       "Name": "crowdstrike-falcon-fusion",
@@ -862,11 +866,21 @@
       "Tag": "production",
       "Owner": "CrowdStrike",
       "Repo": "fusion-skills",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
-      "Valid": false,
-      "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/CrowdStrike/fusion-skills: HTTP 403"
+      "Valid": true,
+      "PluginName": "crowdstrike-falcon-fusion",
+      "PluginVersion": "1.4.0",
+      "Skills": [
+        "authoring",
+        "deployment",
+        "execution",
+        "foundry-redirect",
+        "lookup-files",
+        "setup",
+        "workflows"
+      ],
+      "HasMCP": false
     },
     {
       "Name": "gitguardian",
@@ -898,7 +912,7 @@
       "Subpath": "plugins/security-best-practices",
       "Valid": false,
       "HasMCP": false,
-      "ValidationError": "plugin has neither a skills/ directory nor an mcp.json — at least one component is required"
+      "ValidationError": "plugin.json failed schema validation: jsonschema: '/$schema' does not validate with https://agent-plugins.org/schemas/1.0.0/plugin.schema.json#/properties/$schema/const: value must be \"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json\""
     },
     {
       "Name": "squirrelscan",
@@ -910,11 +924,11 @@
       "Tag": "production",
       "Owner": "squirrelscan",
       "Repo": "squirrelscan",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/squirrelscan/squirrelscan: HTTP 403"
+      "ValidationError": "read plugin.json: open repo-32/plugin.json: no such file or directory"
     },
     {
       "Name": "dodopayments",
@@ -926,11 +940,15 @@
       "Tag": "production",
       "Owner": "dodopayments",
       "Repo": "dodo-agent-plugin",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
-      "Valid": false,
-      "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/dodopayments/dodo-agent-plugin: HTTP 403"
+      "Valid": true,
+      "PluginName": "dodopayments",
+      "PluginVersion": "0.8.2",
+      "Skills": [
+        "dodo-payments"
+      ],
+      "HasMCP": true
     },
     {
       "Name": "open-market-data",
@@ -942,11 +960,15 @@
       "Tag": "production",
       "Owner": "anotb",
       "Repo": "open-market-data",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
-      "Valid": false,
-      "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/anotb/open-market-data: HTTP 403"
+      "Valid": true,
+      "PluginName": "open-market-data",
+      "PluginVersion": "0.2.0",
+      "Skills": [
+        "open-market-data"
+      ],
+      "HasMCP": true
     },
     {
       "Name": "ahujasid/mcp-for-blender",
@@ -958,11 +980,11 @@
       "Tag": "mcp",
       "Owner": "ahujasid",
       "Repo": "mcp-for-blender",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/ahujasid/mcp-for-blender: HTTP 403"
+      "ValidationError": "read plugin.json: open repo-35/plugin.json: no such file or directory"
     },
     {
       "Name": "anthropics/skills",
@@ -974,11 +996,11 @@
       "Tag": "skills",
       "Owner": "anthropics",
       "Repo": "skills",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/anthropics/skills: HTTP 403"
+      "ValidationError": "read plugin.json: open repo-36/plugin.json: no such file or directory"
     },
     {
       "Name": "browserbase/skills",
@@ -990,11 +1012,11 @@
       "Tag": "mcp",
       "Owner": "browserbase",
       "Repo": "skills",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/browserbase/skills: HTTP 403"
+      "ValidationError": "read plugin.json: open repo-37/plugin.json: no such file or directory"
     },
     {
       "Name": "cloudflare/mcp-server-cloudflare",
@@ -1006,11 +1028,11 @@
       "Tag": "mcp",
       "Owner": "cloudflare",
       "Repo": "mcp-server-cloudflare",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/cloudflare/mcp-server-cloudflare: HTTP 403"
+      "ValidationError": "read plugin.json: open repo-38/plugin.json: no such file or directory"
     },
     {
       "Name": "grafana/mcp-grafana",
@@ -1022,11 +1044,11 @@
       "Tag": "mcp",
       "Owner": "grafana",
       "Repo": "mcp-grafana",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/grafana/mcp-grafana: HTTP 403"
+      "ValidationError": "read plugin.json: open repo-39/plugin.json: no such file or directory"
     },
     {
       "Name": "microsoft/playwright-mcp",
@@ -1038,11 +1060,11 @@
       "Tag": "mcp",
       "Owner": "microsoft",
       "Repo": "playwright-mcp",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/microsoft/playwright-mcp: HTTP 403"
+      "ValidationError": "read plugin.json: open repo-40/plugin.json: no such file or directory"
     },
     {
       "Name": "modelcontextprotocol/servers",
@@ -1054,11 +1076,11 @@
       "Tag": "mcp",
       "Owner": "modelcontextprotocol",
       "Repo": "servers",
-      "Ref": "",
+      "Ref": "main",
       "Subpath": "",
       "Valid": false,
       "HasMCP": false,
-      "FetchError": "resolve default branch: GitHub API https://api.github.com/repos/modelcontextprotocol/servers: HTTP 403"
+      "ValidationError": "read plugin.json: open repo-41/plugin.json: no such file or directory"
     }
   ]
 }
