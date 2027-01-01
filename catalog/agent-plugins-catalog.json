@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:41:13.370124828Z",
+  "generated_at": "2027-01-01T14:10:30.484653944Z",
   "source": "https://raw.githubusercontent.com/ZeroPointRepo/awesome-agent-plugins/main/README.md",
   "results": [
     {
@@ -370,7 +370,7 @@
       "Subpath": "",
       "Valid": true,
       "PluginName": "neon-postgres",
-      "PluginVersion": "3.1.8",
+      "PluginVersion": "3.2.0",
       "Skills": [
         "neon",
         "neon-ai-gateway",
